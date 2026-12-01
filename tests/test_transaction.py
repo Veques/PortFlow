@@ -2,8 +2,10 @@ import pytest
 from decimal import Decimal
 from datetime import date
 
+from PortFlow.database.connection import get_connection
 from PortFlow.models.transaction import Transaction
 from PortFlow.models.enums import TransactionType
+from PortFlow.repositories.transaction_repository import add_transaction
 
 
 # Valid transaction
